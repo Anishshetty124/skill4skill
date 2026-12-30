@@ -7,8 +7,9 @@ passport.use(
     {
       clientID: process.env.GOOGLE_CLIENT_ID,
       clientSecret: process.env.GOOGLE_CLIENT_SECRET,
-      // ▼▼▼ FORCE THE HTTPS URL (No 'If/Else' logic allowed) ▼▼▼
-      callbackURL: 'https://api.skill4skill.tech/api/v1/auth/google/callback',
+      callbackURL:
+        process.env.GOOGLE_CALLBACK_URL ||
+        'http://localhost:8000/api/v1/auth/google/callback',
       scope: ['profile', 'email'],
       proxy: true, 
     },
