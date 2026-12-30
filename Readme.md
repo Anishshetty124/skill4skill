@@ -7,7 +7,7 @@ A feature-rich, full-stack web application built on the MERN stack where users t
 
 -----
 
-Live website Link: skill4skill.tech
+Live website Link: https://skill4skill-app.netlify.app
 
 skill4skill is an innovative, full-stack web application built with the MERN stack (MongoDB, Express.js, React.js, Node.js). It functions as a dynamic marketplace that empowers users to exchange their skills and knowledge through a unique virtual credit system, fostering a vibrant community of collaborative learning and mutual growth.
 
@@ -40,7 +40,7 @@ This project is engineered with a professional, scalable, and maintainable archi
 
 ### ✨ Live Demo & Screenshots
 
-**Live Site:** [https://skill4skill.tech](https://skill4skill.tech)
+**Live Site:** [https://skill4skill-app.netlify.app](https://skill4skill-app.netlify.app)
 
 <img width="1920" height="1140" alt="Screenshot 2025-08-16 203957" src="https://github.com/user-attachments/assets/b53edd58-ca30-47be-be6c-b63febb49334" />
 
@@ -358,7 +358,7 @@ The React client is a static application and can be deployed to services like **
       * **Build command:** `npm run build`
       * **Publish directory:** `client/dist`
 5.  **Add your production environment variable:**
-      * `VITE_API_BASE_URL` = https://skill4skill-production-32b3.up.railway.app
+      * `VITE_API_BASE_URL` = https://skillswap-production-21de.up.railway.app/api/v1
 6.  **Deploy\!** Netlify will build your React app and deploy the static files globally.
 
 
